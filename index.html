@@ -560,6 +560,8 @@ document.getElementById("serviceForm").addEventListener("submit", function(event
     event.preventDefault();
 
     const name = document.getElementById("customerName").value.trim();
+    <label for="customerPhone">Your Phone Number</label>
+<input type="tel" id="customerPhone" placeholder="Enter your phone number" required>
     const institution = document.getElementById("institution").value.trim();
     const service = document.getElementById("service").value;
 
