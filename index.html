@@ -29,7 +29,6 @@ body {
     line-height: 1.7;
 }
 
-/* HEADER */
 header {
     background: #082c59;
     color: white;
@@ -80,7 +79,6 @@ nav a:hover {
     color: #f5bd43;
 }
 
-/* HERO */
 .hero {
     background: linear-gradient(120deg, #082c59, #0879b5);
     color: white;
@@ -106,9 +104,11 @@ nav a:hover {
     color: #14243b;
     text-decoration: none;
     padding: 12px 23px;
+    border: none;
     border-radius: 6px;
     font-weight: bold;
     margin: 20px 6px 0;
+    cursor: pointer;
     transition: 0.3s;
 }
 
@@ -117,7 +117,6 @@ nav a:hover {
     transform: translateY(-2px);
 }
 
-/* GENERAL SECTIONS */
 section {
     padding: 60px 7%;
 }
@@ -136,7 +135,6 @@ section {
     color: #64748b;
 }
 
-/* SERVICE CARDS */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -172,7 +170,6 @@ section {
     margin-bottom: 12px;
 }
 
-/* ABOUT */
 .about {
     background: #eaf2fa;
     text-align: center;
@@ -183,12 +180,65 @@ section {
     margin: auto;
 }
 
-/* UPDATES */
 .updates {
     background: white;
 }
 
-/* CONTACT */
+/* SERVICE REQUEST SECTION */
+.service-request {
+    background: #eaf2fa;
+}
+
+.service-box {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #14243b12;
+}
+
+.service-box label {
+    display: block;
+    color: #082c59;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.service-box select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+    color: #202b3c;
+    margin-bottom: 20px;
+}
+
+.service-box select:focus {
+    outline: 2px solid #0879b5;
+}
+
+.service-box .btn {
+    width: 100%;
+    margin: 0;
+    font-size: 16px;
+    background: #128c4a;
+    color: white;
+}
+
+.service-box .btn:hover {
+    background: #08763b;
+}
+
+.service-note {
+    font-size: 13px;
+    color: #64748b;
+    text-align: center;
+    margin-top: 15px;
+}
+
 .contact {
     background: #082c59;
     color: white;
@@ -203,7 +253,6 @@ section {
     color: #e6eff8;
 }
 
-/* FOOTER */
 footer {
     background: #041a35;
     color: #cbd5e1;
@@ -212,9 +261,7 @@ footer {
     font-size: 13px;
 }
 
-/* MOBILE RESPONSIVENESS */
 @media(max-width: 600px) {
-
     header {
         justify-content: center;
         text-align: center;
@@ -257,6 +304,10 @@ footer {
     .heading h2 {
         font-size: 25px;
     }
+
+    .service-box {
+        padding: 23px;
+    }
 }
 </style>
 </head>
@@ -279,6 +330,7 @@ footer {
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#updates">Updates</a>
+        <a href="#choose-service">Get Assistance</a>
         <a href="#contact">Contact</a>
     </nav>
 
@@ -297,9 +349,7 @@ footer {
 
     <a href="#services" class="btn">Explore Our Services</a>
 
-    <a href="https://wa.me/2348165617621" class="btn">
-        Contact Us
-    </a>
+    <a href="#choose-service" class="btn">Get Assistance</a>
 
 </div>
 
@@ -405,6 +455,71 @@ footer {
 
 </section>
 
+<!-- CHOOSE YOUR SERVICE -->
+<section class="service-request" id="choose-service">
+
+    <div class="heading">
+        <h2>Choose the Service You Need</h2>
+        <p>Select your preferred service and continue on WhatsApp.</p>
+    </div>
+
+    <div class="service-box">
+
+        <form id="serviceForm">
+
+            <label for="service">
+                What service would you like assistance with?
+            </label>
+
+            <select id="service" required>
+
+                <option value="">-- Select a service --</option>
+
+                <optgroup label="JAMB Services">
+                    <option value="JAMB ePIN Assistance">JAMB ePIN Assistance</option>
+                    <option value="Change of Institution">Change of Institution</option>
+                    <option value="Change of Course">Change of Course</option>
+                    <option value="JAMB Result Checking">JAMB Result Checking</option>
+                    <option value="JAMB Admission Letter Printing">JAMB Admission Letter Printing</option>
+                </optgroup>
+
+                <optgroup label="WAEC Services">
+                    <option value="WAEC Examination Updates">WAEC Examination Updates</option>
+                    <option value="WAEC Result Verification">WAEC Result Verification</option>
+                </optgroup>
+
+                <optgroup label="NECO Services">
+                    <option value="NECO Examination Updates">NECO Examination Updates</option>
+                    <option value="NECO Result Checking Information">NECO Result Checking Information</option>
+                    <option value="NECO Result Verification">NECO Result Verification</option>
+                </optgroup>
+
+                <optgroup label="Admission Services">
+                    <option value="Admission Updates">Admission Updates</option>
+                    <option value="Admission Screening Information">Admission Screening Information</option>
+                    <option value="School Registration Information">School Registration Information</option>
+                    <option value="Admission Guidance">Admission Guidance</option>
+                </optgroup>
+
+                <option value="Other Enquiries">Other Enquiries</option>
+
+            </select>
+
+            <button type="submit" class="btn">
+                Continue to WhatsApp
+            </button>
+
+        </form>
+
+        <p class="service-note">
+            You will be redirected to WhatsApp with your selected service
+            included in the message.
+        </p>
+
+    </div>
+
+</section>
+
 <!-- CONTACT SECTION -->
 <section class="contact" id="contact">
 
@@ -433,6 +548,37 @@ footer {
     <p>Independent Educational Information and Support Platform.</p>
 
 </footer>
+
+<!-- WHATSAPP SERVICE REDIRECTION -->
+<script>
+
+document.getElementById("serviceForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const service = document.getElementById("service").value;
+
+    if (!service) {
+        alert("Please select a service first.");
+        return;
+    }
+
+    const phoneNumber = "2348165617621";
+
+    const message =
+        "Hello Admission Connect NG. I am interested in " +
+        service +
+        ". Please guide me on how to proceed.";
+
+    const whatsappURL =
+        "https://wa.me/" + phoneNumber +
+        "?text=" + encodeURIComponent(message);
+
+    window.location.href = whatsappURL;
+
+});
+
+</script>
 
 </body>
 </html>
