@@ -560,18 +560,18 @@ document.getElementById("serviceForm").addEventListener("submit", function(event
     event.preventDefault();
 
     const name = document.getElementById("customerName").value.trim();
-    <label for="customerPhone">Your Phone Number</label>
-<input type="tel" id="customerPhone" placeholder="Enter your phone number" required>
+    const phone = document.getElementById("customerPhone").value.trim();
     const institution = document.getElementById("institution").value.trim();
     const service = document.getElementById("service").value;
 
-    if (!name || !service) {
-        alert("Please enter your name and select a service.");
+    if (!name || !phone || !service) {
+        alert("Please enter your name, phone number and select a service.");
         return;
     }
 
     let message = "Hello Admission Connect NG.\n\n";
     message += "My Name: " + name + "\n";
+    message += "My Phone Number: " + phone + "\n";
     message += "Service Needed: " + service + "\n";
 
     if (institution) {
@@ -586,7 +586,7 @@ document.getElementById("serviceForm").addEventListener("submit", function(event
 
     window.open(whatsappURL, "_blank");
 });
-</script>
+            </script>
 
 </body>
 </html>
