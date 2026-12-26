@@ -551,9 +551,7 @@ footer {
 
 <!-- WHATSAPP SERVICE REDIRECTION -->
 <script>
-
 document.getElementById("serviceForm").addEventListener("submit", function(event) {
-
     event.preventDefault();
 
     const service = document.getElementById("service").value;
@@ -563,21 +561,16 @@ document.getElementById("serviceForm").addEventListener("submit", function(event
         return;
     }
 
-    const phoneNumber = "2348165617621";
-
-    const message =
-        "Hello Admission Connect NG. I am interested in " +
+    const message = "Hello Admission Connect NG. I am interested in " +
         service +
         ". Please guide me on how to proceed.";
 
-    const whatsappURL =
-        "https://wa.me/" + phoneNumber +
-        "?text=" + encodeURIComponent(message);
+    const whatsappURL = "https://api.whatsapp.com/send?phone=2348165617621&text=" +
+        encodeURIComponent(message);
 
-    window.location.href = whatsappURL;
-
+    window.open(whatsappURL, "_blank");
 });
-
+</script>
 </script>
 
 </body>
