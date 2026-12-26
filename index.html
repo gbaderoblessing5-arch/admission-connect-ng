@@ -1,201 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Admission Connect NG provides JAMB, WAEC, NECO and university admission information and support.">
-  <title>Admission Connect NG | Your Admission Guide</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Admission Connect NG provides JAMB, WAEC, NECO and admission updates across Nigerian institutions.">
+<title>Admission Connect NG | Your Admission Guide</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      background: #f5f7fb;
-      color: #222;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #073b75;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 27px;
-    }
-
-    nav {
-      background: #052b55;
-      padding: 13px;
-      text-align: center;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 8px;
-      font-size: 14px;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #073b75, #0878bd);
-      color: white;
-      text-align: center;
-      padding: 65px 20px;
-    }
-
-    .hero h2 {
-      font-size: 34px;
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: auto;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #f5b400;
-      color: #17202a;
-      padding: 12px 22px;
-      margin: 20px 5px 0;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    section {
-      padding: 45px 20px;
-      max-width: 1050px;
-      margin: auto;
-    }
-
-    .section-title {
-      text-align: center;
-      color: #073b75;
-      margin-bottom: 25px;
-      font-size: 27px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 24px;
-      border-radius: 10px;
-      box-shadow: 0 3px 12px #00000012;
-    }
-
-    .card h3 {
-      color: #0878bd;
-      margin-bottom: 10px;
-    }
-
-    .contact {
-      text-align: center;
-      background: #e8f1fa;
-      border-radius: 10px;
-    }
-
-    footer {
-      background: #052b55;
-      color: white;
-      text-align: center;
-      padding: 22px;
-    }
-  </style>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f7fb;color:#202b3c;line-height:1.7}
+header{background:#082c59;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:22px;font-weight:bold}
+.logo span{color:#f5bd43}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{background:linear-gradient(120deg,#082c59,#0879b5);color:white;padding:85px 7%;text-align:center}
+.hero h1{font-size:40px;line-height:1.2;margin-bottom:18px}
+.hero p{max-width:680px;margin:auto;color:#e6eff8}
+.btn{display:inline-block;background:#f5bd43;color:#14243b;text-decoration:none;padding:12px 23px;border-radius:6px;font-weight:bold;margin:20px 6px 0}
+section{padding:60px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{color:#082c59;font-size:29px}
+.heading p{color:#64748b}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:27px;border-radius:10px;box-shadow:0 4px 18px #14243b12;border:1px solid #e8edf4}
+.card h3{color:#0879b5;margin-bottom:10px}
+.card p{color:#596779;font-size:14px}
+.icon{font-size:30px;margin-bottom:12px}
+.about{background:#eaf2fa;text-align:center}
+.about p{max-width:780px;margin:auto}
+.updates{background:white}
+.contact{background:#082c59;color:white;text-align:center}
+.contact h2{color:white}
+.contact p{color:#e6eff8}
+footer{background:#041a35;color:#cbd5e1;text-align:center;padding:25px;font-size:13px}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav a{display:inline-block;margin:5px}
+.hero{padding:65px 6%}
+.hero h1{font-size:31px}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>ADMISSION CONNECT NG</h1>
-    <p>Your Trusted Admission Information Hub</p>
-  </header>
+<header>
+<div class="logo">ADMISSION <span>CONNECT NG</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#updates">Updates</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="hero" id="home">
+<h1>Your Journey to Higher Education Starts Here</h1>
+<p>Your trusted source for JAMB, WAEC, NECO and admission information. Stay informed, prepare confidently and take the next step towards your academic future.</p>
+<a href="#services" class="btn">Explore Our Services</a>
+<a href="https://wa.me/2348165617621" class="btn">Contact Us</a>
+</div>
 
-  <div class="hero" id="home">
-    <h2>Your Admission Journey Starts Here</h2>
-    <p>
-      Get reliable educational information, examination updates
-      and admission guidance for institutions across Nigeria.
-    </p>
-    <a class="btn" href="#services">Explore Our Services</a>
-    <a class="btn" href="https://wa.me/2348165617621">Chat With Us</a>
-  </div>
+<section class="about" id="about">
+<div class="heading">
+<h2>Welcome to Admission Connect NG</h2>
+</div>
+<p>We are an independent educational information and support platform committed to helping Nigerian students and candidates access useful examination information, admission updates and registration guidance across different institutions.</p>
+</section>
 
-  <section id="about">
-    <h2 class="section-title">About Us</h2>
-    <p>
-      Admission Connect NG is an educational information and
-      support platform created to help candidates stay informed
-      about JAMB, WAEC, NECO and admission opportunities across
-      different institutions in Nigeria.
-    </p>
-  </section>
+<section id="services">
+<div class="heading">
+<h2>Our Services</h2>
+<p>Educational support for your academic journey</p>
+</div>
 
-  <section id="services">
-    <h2 class="section-title">Our Services</h2>
+<div class="cards">
+<div class="card">
+<div class="icon">🎓</div>
+<h3>JAMB Services</h3>
+<p>ePIN assistance, change of institution or course, JAMB result checking and admission letter printing.</p>
+</div>
 
-    <div class="cards">
+<div class="card">
+<div class="icon">📘</div>
+<h3>WAEC Services</h3>
+<p>WAEC examination information, updates and result verification assistance.</p>
+</div>
 
-      <div class="card">
-        <h3>JAMB Services</h3>
-        <p>ePIN assistance, change of institution or course,
-        result checking and admission letter printing.</p>
-      </div>
+<div class="card">
+<div class="icon">📚</div>
+<h3>NECO Services</h3>
+<p>NECO examination updates, result checking information and result verification assistance.</p>
+</div>
 
-      <div class="card">
-        <h3>WAEC Services</h3>
-        <p>WAEC information, examination updates and result
-        verification assistance.</p>
-      </div>
+<div class="card">
+<div class="icon">🏫</div>
+<h3>Admission Updates</h3>
+<p>Admission announcements, screening information and registration updates from Nigerian institutions.</p>
+</div>
+</div>
+</section>
 
-      <div class="card">
-        <h3>NECO Services</h3>
-        <p>NECO updates, result checking information and
-        result verification assistance.</p>
-      </div>
+<section class="updates" id="updates">
+<div class="heading">
+<h2>Latest Updates</h2>
+<p>Stay informed about important educational announcements.</p>
+</div>
+<div class="cards">
+<div class="card">
+<h3>JAMB Updates</h3>
+<p>Get important UTME registration and examination announcements.</p>
+</div>
+<div class="card">
+<h3>WAEC & NECO Updates</h3>
+<p>Stay informed about examination schedules and result announcements.</p>
+</div>
+<div class="card">
+<h3>Admission News</h3>
+<p>Follow admission announcements and screening information from institutions.</p>
+</div>
+</div>
+</section>
 
-      <div class="card">
-        <h3>Admission Updates</h3>
-        <p>Admission announcements, screening information
-        and important registration updates from institutions.</p>
-      </div>
+<section class="contact" id="contact">
+<div class="heading">
+<h2>Need Admission Assistance?</h2>
+<p>Connect with Admission Connect NG for enquiries and available services.</p>
+<a href="https://wa.me/2348165617621" class="btn">Chat With Us on WhatsApp</a>
+</div>
+</section>
 
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2 class="section-title">Need Assistance?</h2>
-    <p>Contact us for enquiries and available services.</p>
-    <a class="btn" href="https://wa.me/2348165617621">
-      Contact Us on WhatsApp
-    </a>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 Admission Connect NG. All Rights Reserved.</p>
-    <p>Independent educational information and support platform.</p>
-  </footer>
+<footer>
+<p>© 2026 Admission Connect NG. All Rights Reserved.</p>
+<p>Independent Educational Information and Support Platform.</p>
+</footer>
 
 </body>
 </html>
