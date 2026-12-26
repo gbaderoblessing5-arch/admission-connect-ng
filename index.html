@@ -4,20 +4,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Admission Connect NG provides Nigerian admission updates, JAMB, WAEC and NECO support and guidance for students seeking admission into higher institutions.">
-<meta name="keywords" content="Admission Connect NG, JAMB, WAEC, NECO, Nigerian universities, polytechnics, colleges, admission updates">
-<meta name="author" content="Admission Connect NG">
+<meta name="description" content="Admission Connect NG - Your trusted platform for Nigerian admission updates, JAMB, WAEC and NECO services.">
+<meta name="theme-color" content="#071a36">
 <title>Admission Connect NG | Your Admission Guide</title>
 
 <style>
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
 :root {
-    --navy: #071b3a;
-    --blue: #103d70;
-    --gold: #d6a637;
+    --navy: #071a36;
+    --navy-light: #102b52;
+    --blue: #1265d8;
+    --blue-light: #eaf3ff;
+    --gold: #f5bd45;
     --white: #ffffff;
-    --light: #f4f7fb;
-    --text: #263449;
-    --muted: #66758a;
+    --dark: #172b46;
+    --grey: #718096;
+    --background: #f5f8ff;
+    --border: #dfe8f5;
+    --shadow: 0 12px 35px rgba(7,26,54,0.10);
 }
 
 * {
@@ -28,680 +36,1133 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: var(--light);
-    color: var(--text);
-    line-height: 1.6;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--dark);
+    line-height: 1.7;
+    overflow-x: hidden;
 }
 
-header {
-    background: var(--navy);
-    color: white;
-    padding: 15px 6%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
+img {
+    max-width: 100%;
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 17px;
-    font-weight: bold;
-}
-
-.logo img {
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-nav {
-    display: flex;
-    gap: 17px;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
+a {
     text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
+    color: inherit;
 }
 
-nav a:hover {
-    color: var(--gold);
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: inherit;
 }
 
-.hero {
-    background: linear-gradient(120deg, #071b3a, #164b80);
-    color: white;
-    padding: 90px 7%;
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
     text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
 }
 
-.hero h1 {
-    font-size: 39px;
-    margin-bottom: 15px;
+.section-heading small {
+    color: var(--blue);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
 
-.hero p {
-    max-width: 700px;
-    margin: 0 auto 25px;
-    font-size: 17px;
+.section-heading h2 {
+    color: var(--navy);
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--grey);
 }
 
 .btn {
     display: inline-block;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
     background: var(--gold);
     color: var(--navy);
-    padding: 12px 23px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-    border: none;
-    cursor: pointer;
+    font-weight: 800;
+    transition: 0.3s;
 }
 
 .btn:hover {
-    opacity: 0.88;
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
 }
 
-section {
-    padding: 65px 7%;
+.btn-blue {
+    background: var(--blue);
+    color: white;
 }
 
-.section-title {
+.btn-outline {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+/* =========================================
+   2. HEADER AND NAVIGATION
+========================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(7,26,54,0.97);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: 900;
+    font-size: 16px;
+}
+
+.brand img {
+    width: 49px;
+    height: 49px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: white;
+}
+
+.brand span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-contact {
+    padding: 10px 16px;
+    border-radius: 7px;
+    background: var(--gold);
+    color: var(--navy) !important;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+}
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    background:
+        radial-gradient(circle at 15% 15%, #247ce777, transparent 35%),
+        radial-gradient(circle at 85% 80%, #f5bd4533, transparent 30%),
+        linear-gradient(130deg, #041126, #0b3670, #09234b);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+    top: -230px;
+    right: -100px;
+    animation: float 9s infinite ease-in-out;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 50%;
+    bottom: -250px;
+    left: -100px;
+    animation: float 8s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(25px) rotate(12deg);
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    padding: 80px 0;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 8px 17px;
+    border: 1px solid rgba(245,189,69,0.7);
+    background: rgba(245,189,69,0.12);
+    border-radius: 30px;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 680px;
+    color: #dce9ff;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================
+   4. STATISTICS
+========================================= */
+
+.stats {
+    background: white;
+    padding: 35px 0;
+    box-shadow: var(--shadow);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
     text-align: center;
+}
+
+.stat-item h3 {
+    color: var(--blue);
+    font-size: 30px;
+}
+
+.stat-item p {
+    color: var(--grey);
+    font-size: 14px;
+}
+
+/* =========================================
+   5. ABOUT SECTION
+========================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.about-card h3 {
     color: var(--navy);
-    font-size: 29px;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: var(--grey);
+    margin-bottom: 14px;
+}
+
+.about-art {
+    min-height: 330px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 30px;
+    color: white;
+    background:
+        radial-gradient(circle at top right, #f5bd4577, transparent 35%),
+        linear-gradient(135deg, #08244d, #1265d8);
+}
+
+.about-art h3 {
+    font-size: 34px;
+}
+
+.about-art span {
+    color: var(--gold);
+}
+
+.about-list {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.about-list li {
+    margin: 10px 0;
+    color: var(--dark);
+}
+
+.about-list li::before {
+    content: "✓ ";
+    color: var(--blue);
+    font-weight: 900;
+}
+
+/* =========================================
+   6. MISSION AND VISION
+========================================= */
+
+.mission-section {
+    background: #edf4ff;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.mission-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: var(--shadow);
+}
+
+.mission-card h3 {
+    color: var(--navy);
+    font-size: 22px;
     margin-bottom: 12px;
 }
 
-.lead {
-    text-align: center;
-    max-width: 750px;
-    margin: 0 auto 35px;
-    color: var(--muted);
+.mission-card p {
+    color: var(--grey);
 }
 
-.about {
+/* =========================================
+   7. SERVICES
+========================================= */
+
+.services {
     background: white;
-    text-align: center;
-}
-
-.about-content {
-    max-width: 850px;
-    margin: auto;
 }
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
 }
 
 .service-card {
+    padding: 27px 22px;
     background: white;
-    padding: 25px;
-    border-radius: 9px;
-    border-bottom: 4px solid var(--gold);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: var(--gold);
+}
+
+.service-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: var(--blue-light);
+    font-size: 26px;
+    margin-bottom: 18px;
 }
 
 .service-card h3 {
     color: var(--navy);
-    margin-bottom: 12px;
+    font-size: 19px;
+    margin-bottom: 10px;
 }
 
-.service-card ul {
-    padding-left: 19px;
+.service-card p {
+    color: var(--grey);
+    font-size: 14px;
+    margin-bottom: 18px;
 }
+
+.service-card a {
+    color: var(--blue);
+    font-weight: 800;
+    font-size: 14px;
+}
+
+/* =========================================
+   8. SERVICE DETAILS
+========================================= */
+
+.service-details {
+    background: #edf4ff;
+}
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.detail-box {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.detail-box h3 {
+    color: var(--navy);
+    margin-bottom: 14px;
+}
+
+.detail-box ul {
+    padding-left: 20px;
+    color: var(--grey);
+}
+
+.detail-box li {
+    margin: 8px 0;
+}
+
+/* =========================================
+   9. INSTITUTION DIRECTORY
+========================================= */
 
 .institutions {
     background: white;
 }
 
-.search-box {
+.directory-intro {
+    text-align: center;
+    color: var(--grey);
+    margin-bottom: 25px;
+}
+
+.directory-panel {
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: #f2f7ff;
+}
+
+.directory-search {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5e0ef;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    color: var(--dark);
+}
+
+.input-field:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(18,101,216,0.1);
+}
+
+.directory-note {
+    color: var(--grey);
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.category-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.category-btn {
+    padding: 10px 16px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background: white;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.category-btn.active {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+}
+
+.directory-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.directory-status strong {
+    color: var(--navy);
+}
+
+.clear-btn {
+    border: none;
+    background: #eaf3ff;
+    color: var(--blue);
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-weight: 700;
+}
+
+.institution-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.institution-card {
+    padding: 19px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.25s;
+}
+
+.institution-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--blue);
+    box-shadow: var(--shadow);
+}
+
+.institution-card h3 {
+    color: var(--navy);
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 9px;
+}
+
+.institution-card p {
+    color: var(--grey);
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.institution-card button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-weight: 800;
+}
+
+.institution-card button:hover {
+    background: var(--blue);
+    color: white;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 20px;
+    background: #f7faff;
+    border-radius: 12px;
+    color: var(--grey);
+}
+
+/* =========================================
+   10. APPLICATION SECTION
+========================================= */
+
+.application {
+    background: #edf4ff;
+}
+
+.application-card {
     max-width: 850px;
     margin: auto;
-    padding: 30px;
-    background: var(--light);
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    padding: 35px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: var(--shadow);
 }
 
-label {
+.application-card h3 {
+    font-size: 25px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.application-card > p {
+    color: var(--grey);
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
     display: block;
-    margin: 14px 0 7px;
-    font-weight: bold;
     color: var(--navy);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 7px;
 }
 
-input, select, textarea {
+textarea.input-field {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.submit-btn {
     width: 100%;
-    padding: 13px;
-    border: 1px solid #ccd5e0;
-    border-radius: 5px;
-    font-size: 15px;
-    background: white;
+    font-size: 16px;
 }
 
-input:focus, select:focus, textarea:focus {
-    outline: 2px solid var(--gold);
-    border-color: var(--gold);
+/* =========================================
+   11. ADMISSION UPDATES
+========================================= */
+
+.updates {
+    background:
+        radial-gradient(circle at 15% 20%, #247ce755, transparent 35%),
+        linear-gradient(120deg, #071a36, #1057ae);
+    color: white;
 }
 
-.search-box .btn {
-    margin-top: 18px;
-    width: 100%;
+.updates .section-heading h2 {
+    color: white;
 }
 
-.official-links {
-    margin-top: 30px;
-    padding: 20px;
-    background: white;
-    border-radius: 8px;
+.updates .section-heading p {
+    color: #d5e4ff;
 }
 
-.official-links h3 {
-    color: var(--navy);
+.update-card {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    text-align: center;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 18px;
+}
+
+.update-card h3 {
+    font-size: 26px;
     margin-bottom: 12px;
 }
 
-.official-links a {
-    display: block;
-    color: #125da1;
-    margin: 10px 0;
-    font-weight: bold;
-    text-decoration: none;
+.update-card p {
+    color: #dce9ff;
+    margin-bottom: 22px;
 }
 
-.official-links a:hover {
-    text-decoration: underline;
+/* =========================================
+   12. HOW IT WORKS
+========================================= */
+
+.how-it-works {
+    background: white;
 }
 
-.notice {
-    margin-top: 20px;
-    padding: 15px;
-    background: #fff5d9;
-    border-left: 4px solid var(--gold);
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.step-card {
+    text-align: center;
+    padding: 30px 22px;
+    background: #f7faff;
+    border-radius: 15px;
+}
+
+.step-number {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    background: var(--blue);
+    color: white;
+    font-size: 22px;
+    font-weight: 900;
+    border-radius: 50%;
+}
+
+.step-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    color: var(--grey);
     font-size: 14px;
 }
 
-.updates {
-    text-align: center;
+/* =========================================
+   13. FAQ
+========================================= */
+
+.faq {
+    background: #edf4ff;
 }
 
-.updates-content {
-    max-width: 750px;
+.faq-list {
+    max-width: 850px;
     margin: auto;
-    background: white;
-    padding: 30px;
-    border-radius: 9px;
 }
+
+.faq-item {
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 13px;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(7,26,54,0.05);
+}
+
+.faq-question {
+    width: 100%;
+    padding: 19px;
+    border: none;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    gap: 15px;
+    color: var(--navy);
+    font-weight: 800;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 19px 19px;
+    color: var(--grey);
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .faq-question {
+    color: var(--blue);
+}
+
+/* =========================================
+   14. CONTACT
+========================================= */
 
 .contact {
     background: white;
 }
 
-.contact-container {
-    max-width: 750px;
-    margin: auto;
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 28px;
+}
+
+.contact-info {
+    background: var(--navy);
+    color: white;
+    border-radius: 16px;
+    padding: 32px;
+}
+
+.contact-info h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: #d5e4ff;
+    margin-bottom: 18px;
+}
+
+.contact-info a {
+    color: var(--gold);
 }
 
 .contact-form {
-    background: var(--light);
-    padding: 25px;
-    border-radius: 9px;
+    padding: 30px;
+    background: #f7faff;
+    border-radius: 16px;
 }
 
-.contact-form .btn {
-    width: 100%;
-    margin-top: 20px;
+.contact-form h3 {
+    color: var(--navy);
+    font-size: 24px;
+    margin-bottom: 20px;
 }
 
-.whatsapp {
-    display: inline-block;
-    margin-top: 20px;
-    background: #168b48;
-    color: white;
-    padding: 13px 22px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
+/* =========================================
+   15. FOOTER
+========================================= */
 
 footer {
-    background: var(--navy);
+    background: #041126;
     color: white;
-    text-align: center;
-    padding: 25px 7%;
+    padding: 45px 0 20px;
 }
 
-footer p {
-    margin: 6px 0;
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-column h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.footer-column p,
+.footer-column a {
+    color: #c3d2e9;
     font-size: 14px;
 }
 
-@media(max-width: 700px) {
-    header {
-        justify-content: center;
-        text-align: center;
-    }
+.footer-column a {
+    display: block;
+    margin: 8px 0;
+}
 
-    nav {
-        justify-content: center;
-    }
+.footer-column a:hover {
+    color: var(--gold);
+}
 
-    .hero h1 {
-        font-size: 29px;
-    }
+.footer-bottom {
+    border-top: 1px solid #ffffff22;
+    padding-top: 20px;
+    text-align: center;
+    color: #c3d2e9;
+    font-size: 13px;
+}
 
-    section {
-        padding: 48px 5%;
-    }
+/* =========================================
+   16. FLOATING WHATSAPP
+========================================= */
 
-    .search-box {
-        padding: 20px;
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 999;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #20c76b;
+    color: white;
+    font-size: 27px;
+    box-shadow: 0 5px 20px #0003;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   17. ANIMATION
+========================================= */
+
+.fade-in {
+    animation: appear 0.8s ease both;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
+
+/* =========================================
+   18. TABLET RESPONSIVENESS
+========================================= */
+
+@media(max-width: 950px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .institution-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================================
+   19. MOBILE RESPONSIVENESS
+========================================= */
+
+@media(max-width: 760px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        padding: 22px;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .about-grid,
+    .mission-grid,
+    .service-detail-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .directory-search {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 520px) {
+    .section {
+        padding: 60px 0;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .services-grid,
+    .institution-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .application-card,
+    .contact-form {
+        padding: 22px;
+    }
+
+    .category-tabs {
+        gap: 7px;
+    }
+
+    .category-btn {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .brand {
+        font-size: 13px;
+    }
+
+    .brand img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
 </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">
-        <img src="https://raw.githubusercontent.com/gbaderoblessing5-arch/admission-connect-ng/main/image.png"
-             alt="Admission Connect NG Logo">
-        <span>ADMISSION CONNECT NG</span>
-    </div>
+<!-- =========================================
+     HEADER
+========================================= -->
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#institutions">Institutions</a>
-        <a href="#updates">Updates</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<header>
+<div class="container navbar">
+
+<a href="#home" class="brand">
+<img src="https://raw.githubusercontent.com/gbaderoblessing5-arch/admission-connect-ng/main/image.png" alt="Admission Connect NG Logo">
+<div>
+ADMISSION <span>CONNECT NG</span>
+</div>
+</a>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+☰
+</button>
+
+<nav class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#institutions">Institutions</a>
+<a href="#updates">Updates</a>
+<a href="#faq">FAQs</a>
+<a href="#contact" class="nav-contact">Contact Us</a>
+</nav>
+
+</div>
 </header>
 
-<main>
+<!-- =========================================
+     HERO
+========================================= -->
 
 <section class="hero" id="home">
-    <h1>Your Journey to Higher Education Starts Here</h1>
-    <p>
-        Get admission information, JAMB assistance, examination updates
-        and guidance on your journey into higher institutions across Nigeria.
-    </p>
-    <a href="#contact" class="btn">Get Started</a>
-</section>
+<div class="container">
 
-<section class="about" id="about">
-    <div class="about-content">
-        <h2 class="section-title">About Admission Connect NG</h2>
-        <p>
-            Admission Connect NG is an independent educational information
-            and support platform created to help students access admission
-            updates, examination information and registration guidance.
-        </p>
-        <p>
-            Our goal is to make educational information easier to access
-            and help candidates make informed admission decisions.
-        </p>
-    </div>
-</section>
+<div class="hero-content fade-in">
 
-<section id="services">
-    <h2 class="section-title">Our Services</h2>
-    <p class="lead">
-        Explore the educational support and information available through
-        Admission Connect NG.
-    </p>
+<div class="hero-tag">
+YOUR TRUSTED ADMISSION INFORMATION PLATFORM
+</div>
 
-    <div class="services-grid">
-
-        <div class="service-card">
-            <h3>JAMB Services</h3>
-            <ul>
-                <li>ePIN assistance</li>
-                <li>Change of institution</li>
-                <li>Change of course</li>
-                <li>JAMB result checking</li>
-                <li>Admission letter printing</li>
-                <li>UTME registration guidance</li>
-            </ul>
-        </div>
-
-        <div class="service-card">
-            <h3>WAEC Services</h3>
-            <ul>
-                <li>WAEC examination updates</li>
-                <li>WAEC result information</li>
-                <li>Result verification assistance</li>
-                <li>Examination information</li>
-            </ul>
-        </div>
-
-        <div class="service-card">
-            <h3>NECO Services</h3>
-            <ul>
-                <li>NECO examination updates</li>
-                <li>NECO result checking information</li>
-                <li>Result verification assistance</li>
-                <li>Examination information</li>
-            </ul>
-        </div>
-
-        <div class="service-card">
-            <h3>Admission Updates</h3>
-            <ul>
-                <li>University admission updates</li>
-                <li>Polytechnic admission updates</li>
-                <li>College admission updates</li>
-                <li>Screening information</li>
-                <li>Admission registration guidance</li>
-            </ul>
-        </div>
-
-    </div>
-</section>
-
-<section class="institutions" id="institutions">
-    <h2 class="section-title">Find Your Preferred Institution</h2>
-    <p class="lead">
-        Search for universities, polytechnics and colleges in Nigeria
-        through the official institution directories.
-    </p>
-
-    <div class="search-box">
-
-        <form id="institutionSearch">
-
-            <label for="institutionType">Select Institution Category</label>
-            <select id="institutionType" required>
-                <option value="">Choose institution category</option>
-                <option value="university">Universities</option>
-                <option value="polytechnic">Polytechnics</option>
-                <option value="college">Colleges of Education</option>
-                <option value="nursing">Colleges of Nursing</option>
-                <option value="health">Colleges of Health Technology</option>
-                <option value="other">Other approved technical institutions</option>
-            </select>
-
-            <label for="institutionName">Institution Name</label>
-            <input
-                type="search"
-                id="institutionName"
-                placeholder="Enter institution name, town or state">
-
-            <label for="institutionState">Select State</label>
-            <select id="institutionState">
-                <option value="">All States</option>
-                <option>Abia</option>
-                <option>Adamawa</option>
-                <option>Akwa Ibom</option>
-                <option>Anambra</option>
-                <option>Bauchi</option>
-                <option>Bayelsa</option>
-                <option>Benue</option>
-                <option>Borno</option>
-                <option>Cross River</option>
-                <option>Delta</option>
-                <option>Ebonyi</option>
-                <option>Edo</option>
-                <option>Ekiti</option>
-                <option>Enugu</option>
-                <option>Gombe</option>
-                <option>Imo</option>
-                <option>Jigawa</option>
-                <option>Kaduna</option>
-                <option>Kano</option>
-                <option>Katsina</option>
-                <option>Kebbi</option>
-                <option>Kogi</option>
-                <option>Kwara</option>
-                <option>Lagos</option>
-                <option>Nasarawa</option>
-                <option>Niger</option>
-                <option>Ogun</option>
-                <option>Ondo</option>
-                <option>Osun</option>
-                <option>Oyo</option>
-                <option>Plateau</option>
-                <option>Rivers</option>
-                <option>Sokoto</option>
-                <option>Taraba</option>
-                <option>Yobe</option>
-                <option>Zamfara</option>
-                <option>Federal Capital Territory</option>
-            </select>
-
-            <button type="submit" class="btn">
-                Search Official Institution Directory
-            </button>
-
-        </form>
-
-        <div class="official-links">
-            <h3>Official Institution Directories</h3>
-
-            <a href="https://enuc.nuc.edu.ng/nus" target="_blank" rel="noopener">
-                National Universities Commission (NUC) – Universities
-            </a>
-
-            <a href="https://digitalnbte.nbte.gov.ng/Public/Institutions"
-               target="_blank" rel="noopener">
-                National Board for Technical Education (NBTE) – Polytechnics and Technical Institutions
-            </a>
-
-            <a href="https://www.ncce.gov.ng/AccreditedColleges"
-               target="_blank" rel="noopener">
-                National Commission for Colleges of Education (NCCE) – Colleges of Education
-            </a>
-        </div>
-
-        <div class="notice">
-            <strong>Important:</strong> Always confirm the accreditation
-            and admission status of an institution through the relevant
-            official regulatory body before making payments or applying.
-        </div>
-
-    </div>
-</section>
-
-<section class="updates" id="updates">
-    <h2 class="section-title">Latest Admission Updates</h2>
-    <p class="lead">
-        Stay informed about JAMB, WAEC, NECO and admission announcements.
-    </p>
-
-    <div class="updates-content">
-        <h3>Don't Miss Important Information</h3>
-        <p>
-            Join our WhatsApp community to receive educational updates,
-            admission announcements and useful registration information.
-        </p>
-
-        <a class="whatsapp"
-           href="https://wa.me/2348165617621"
-           target="_blank" rel="noopener">
-            Join Our WhatsApp Community
-        </a>
-    </div>
-</section>
-
-<section class="contact" id="contact">
-    <h2 class="section-title">Request Our Services</h2>
-    <p class="lead">
-        Complete the form and continue your request through WhatsApp.
-    </p>
-
-    <div class="contact-container">
-        <form class="contact-form" id="serviceForm">
-
-            <label for="customerName">Full Name</label>
-            <input
-                type="text"
-                id="customerName"
-                placeholder="Enter your full name"
-                required>
-
-            <label for="customerPhone">Phone Number</label>
-            <input
-                type="tel"
-                id="customerPhone"
-                placeholder="Enter your phone number"
-                required>
-
-            <label for="institution">Preferred Institution</label>
-            <input
-                type="text"
-                id="institution"
-                placeholder="Enter your preferred institution"
-                required>
-
-            <label for="service">Select Service Needed</label>
-            <select id="service" required>
-                <option value="">Choose a service</option>
-                <option>JAMB ePIN Assistance</option>
-                <option>Change of Institution</option>
-                <option>Change of Course</option>
-                <option>JAMB Result Checking</option>
-                <option>JAMB Admission Letter Printing</option>
-                <option>WAEC Services</option>
-                <option>NECO Services</option>
-                <option>University Admission Updates</option>
-                <option>Polytechnic Admission Updates</option>
-                <option>College Admission Updates</option>
-                <option>Other Enquiries</option>
-            </select>
-
-            <button type="submit" class="btn">
-                Submit Request Through WhatsApp
-            </button>
-
-        </form>
-
-        <div style="text-align:center;">
-            <p style="margin-top:25px;">
-                You can also contact us directly through WhatsApp.
-            </p>
-
-            <a class="whatsapp"
-               href="https://wa.me/2348165617621"
-               target="_blank" rel="noopener">
-                Chat With Us on WhatsApp
-            </a>
-        </div>
-    </div>
-</section>
-
-</main>
-
-<footer>
-    <p><strong>ADMISSION CONNECT NG</strong></p>
-    <p>Your Journey to Higher Education Starts Here.</p>
-    <p>WhatsApp: +234 816 561 7621</p>
-    <p>&copy; <span id="year"></span> Admission Connect NG. All Rights Reserved.</p>
-    <p>
-        Admission Connect NG is an independent educational information
-        and support platform. It is not an official representative of
-        JAMB, WAEC, NECO, NUC, NBTE, NCCE or any institution.
-    </p>
-</footer>
-
-<script>
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-document.getElementById("institutionSearch")
-.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    const category =
-        document.getElementById("institutionType").value;
-
-    const name =
-        document.getElementById("institutionName").value.trim();
-
-    const state =
-        document.getElementById("institutionState").value;
-
-    if (!category) {
-        alert("Please select an institution category.");
-        return;
-    }
-
-    let directoryURL = "";
-
-    if (category === "university") {
-        directoryURL = "https://enuc.nuc.edu.ng/nus";
-    } else if (category === "college") {
-        directoryURL = "https://www.ncce.gov.ng/AccreditedColleges";
-    } else {
-        directoryURL =
-            "https://digitalnbte.nbte.gov.ng/Public/Institutions";
-    }
-
-    let message = "Please search the official institution directory.";
-
-    if (name || state) {
-        message += "\nInstitution: " + (name || "Not specified");
-        message += "\nState: " + (state || "All States");
-    }
-
-    alert(message + "\n\nThe official directory will now open. Enter your search there.");
-
-    window.open(directoryURL, "_blank");
-});
-
-document.getElementById("serviceForm")
-.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    const customerName =
-        document.getElementById("customerName").value.trim();
-
-    const customerPhone =
-        document.getElementById("customerPhone").value.trim();
-
-    const institution =
-        document.getElementById("institution").value.trim();
-
-    const service =
-        document.getElementById("service").value;
-
-    if (!customerName || !customerPhone || !institution || !service) {
-        alert("Please complete all the required fields.");
-        return;
-    }
-
-    const message =
-`Hello Admission Connect NG.
-
-Customer Name: ${customerName}
-Phone Number: ${customerPhone}
-Preferred Institution: ${institution}
-Service Needed: ${service}
-
-Please guide me on how to proceed.`;
-
-    const whatsappURL =
-        "https://api.whatsapp.com/send?phone=2348165617621&text=" +
-        encodeURIComponent(message);
-
-    window.open(whatsappURL, "_blank");
-});
-</script>
-
-</body>
-</html>
+<h1>
+Your Educational Journey
+S
