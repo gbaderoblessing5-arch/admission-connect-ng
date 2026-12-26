@@ -4,38 +4,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="Admission Connect NG provides JAMB, WAEC, NECO and admission updates across Nigerian institutions.">
-
-<meta name="theme-color" content="#082c59">
-
+<meta name="description" content="Admission Connect NG provides Nigerian admission updates, JAMB, WAEC and NECO support and guidance for students seeking admission into higher institutions.">
+<meta name="keywords" content="Admission Connect NG, JAMB, WAEC, NECO, Nigerian universities, polytechnics, colleges, admission updates">
+<meta name="author" content="Admission Connect NG">
 <title>Admission Connect NG | Your Admission Guide</title>
 
 <style>
+:root {
+    --navy: #071b3a;
+    --blue: #103d70;
+    --gold: #d6a637;
+    --white: #ffffff;
+    --light: #f4f7fb;
+    --text: #263449;
+    --muted: #66758a;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
-html {
     scroll-behavior: smooth;
 }
 
 body {
-    background: #f5f7fb;
-    color: #202b3c;
-    line-height: 1.7;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.6;
 }
 
 header {
-    background: #082c59;
+    background: var(--navy);
     color: white;
-    padding: 12px 6%;
+    padding: 15px 6%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     flex-wrap: wrap;
     gap: 15px;
 }
@@ -43,270 +48,266 @@ header {
 .logo {
     display: flex;
     align-items: center;
-    gap: 12px;
-    font-size: 22px;
+    gap: 10px;
+    font-size: 17px;
     font-weight: bold;
 }
 
 .logo img {
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
-    display: block;
-    flex-shrink: 0;
-}
-
-.logo span {
-    color: #f5bd43;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 nav {
     display: flex;
+    gap: 17px;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 5px;
     font-size: 14px;
-    transition: 0.3s;
+    font-weight: bold;
 }
 
 nav a:hover {
-    color: #f5bd43;
+    color: var(--gold);
 }
 
 .hero {
-    background: linear-gradient(120deg, #082c59, #0879b5);
+    background: linear-gradient(120deg, #071b3a, #164b80);
     color: white;
-    padding: 85px 7%;
+    padding: 90px 7%;
     text-align: center;
 }
 
 .hero h1 {
-    font-size: 40px;
-    line-height: 1.2;
-    margin-bottom: 18px;
+    font-size: 39px;
+    margin-bottom: 15px;
 }
 
 .hero p {
-    max-width: 680px;
-    margin: auto;
-    color: #e6eff8;
+    max-width: 700px;
+    margin: 0 auto 25px;
+    font-size: 17px;
 }
 
 .btn {
     display: inline-block;
-    background: #f5bd43;
-    color: #14243b;
-    text-decoration: none;
+    background: var(--gold);
+    color: var(--navy);
     padding: 12px 23px;
-    border: none;
-    border-radius: 6px;
+    border-radius: 5px;
+    text-decoration: none;
     font-weight: bold;
-    margin: 20px 6px 0;
+    border: none;
     cursor: pointer;
-    transition: 0.3s;
 }
 
 .btn:hover {
-    background: white;
-    transform: translateY(-2px);
+    opacity: 0.88;
 }
 
 section {
-    padding: 60px 7%;
+    padding: 65px 7%;
 }
 
-.heading {
+.section-title {
     text-align: center;
-    margin-bottom: 35px;
-}
-
-.heading h2 {
-    color: #082c59;
+    color: var(--navy);
     font-size: 29px;
+    margin-bottom: 12px;
 }
 
-.heading p {
-    color: #64748b;
+.lead {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: var(--muted);
 }
 
-.cards {
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 22px;
 }
 
-.card {
+.service-card {
     background: white;
-    padding: 27px;
-    border-radius: 10px;
-    box-shadow: 0 4px 18px #14243b12;
-    border: 1px solid #e8edf4;
-    transition: 0.3s;
+    padding: 25px;
+    border-radius: 9px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
 }
 
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 22px #14243b20;
-}
-
-.card h3 {
-    color: #0879b5;
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: #596779;
-    font-size: 14px;
-}
-
-.icon {
-    font-size: 30px;
+.service-card h3 {
+    color: var(--navy);
     margin-bottom: 12px;
 }
 
-.about {
-    background: #eaf2fa;
-    text-align: center;
+.service-card ul {
+    padding-left: 19px;
 }
 
-.about p {
-    max-width: 780px;
+.institutions {
+    background: white;
+}
+
+.search-box {
+    max-width: 850px;
     margin: auto;
+    padding: 30px;
+    background: var(--light);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd5e0;
+    border-radius: 5px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--gold);
+    border-color: var(--gold);
+}
+
+.search-box .btn {
+    margin-top: 18px;
+    width: 100%;
+}
+
+.official-links {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.official-links h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.official-links a {
+    display: block;
+    color: #125da1;
+    margin: 10px 0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.official-links a:hover {
+    text-decoration: underline;
+}
+
+.notice {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff5d9;
+    border-left: 4px solid var(--gold);
+    font-size: 14px;
 }
 
 .updates {
-    background: white;
+    text-align: center;
 }
 
-/* SERVICE REQUEST SECTION */
-.service-request {
-    background: #eaf2fa;
-}
-
-.service-box {
-    max-width: 650px;
+.updates-content {
+    max-width: 750px;
     margin: auto;
     background: white;
-    padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px #14243b12;
-}
-
-.service-box label {
-    display: block;
-    color: #082c59;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.service-box select {
-    width: 100%;
-    padding: 15px;
-    border: 1px solid #cbd5e1;
-    border-radius: 7px;
-    font-size: 15px;
-    background: white;
-    color: #202b3c;
-    margin-bottom: 20px;
-}
-
-.service-box select:focus {
-    outline: 2px solid #0879b5;
-}
-
-.service-box .btn {
-    width: 100%;
-    margin: 0;
-    font-size: 16px;
-    background: #128c4a;
-    color: white;
-}
-
-.service-box .btn:hover {
-    background: #08763b;
-}
-
-.service-note {
-    font-size: 13px;
-    color: #64748b;
-    text-align: center;
-    margin-top: 15px;
+    padding: 30px;
+    border-radius: 9px;
 }
 
 .contact {
-    background: #082c59;
-    color: white;
-    text-align: center;
+    background: white;
 }
 
-.contact h2 {
-    color: white;
+.contact-container {
+    max-width: 750px;
+    margin: auto;
 }
 
-.contact p {
-    color: #e6eff8;
+.contact-form {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 9px;
+}
+
+.contact-form .btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    background: #168b48;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 footer {
-    background: #041a35;
-    color: #cbd5e1;
+    background: var(--navy);
+    color: white;
     text-align: center;
-    padding: 25px;
-    font-size: 13px;
+    padding: 25px 7%;
 }
 
-@media(max-width: 600px) {
+footer p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+@media(max-width: 700px) {
     header {
         justify-content: center;
         text-align: center;
-        padding: 12px 4%;
-    }
-
-    .logo {
-        justify-content: center;
-        font-size: 18px;
-        gap: 10px;
-    }
-
-    .logo img {
-        width: 85px;
-        height: 85px;
     }
 
     nav {
         justify-content: center;
     }
 
-    nav a {
-        display: inline-block;
-        margin: 5px;
-        font-size: 13px;
-    }
-
-    .hero {
-        padding: 65px 6%;
-    }
-
     .hero h1 {
-        font-size: 31px;
+        font-size: 29px;
     }
 
     section {
-        padding: 45px 6%;
+        padding: 48px 5%;
     }
 
-    .heading h2 {
-        font-size: 25px;
-    }
-
-    .service-box {
-        padding: 23px;
+    .search-box {
+        padding: 20px;
     }
 }
 </style>
@@ -314,14 +315,10 @@ footer {
 
 <body>
 
-<!-- HEADER -->
 <header>
-
     <div class="logo">
-        <img
-            src="https://raw.githubusercontent.com/gbaderoblessing5-arch/admission-connect-ng/main/image.png"
-            alt="Admission Connect NG Logo">
-
+        <img src="https://raw.githubusercontent.com/gbaderoblessing5-arch/admission-connect-ng/main/image.png"
+             alt="Admission Connect NG Logo">
         <span>ADMISSION CONNECT NG</span>
     </div>
 
@@ -329,256 +326,374 @@ footer {
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#institutions">Institutions</a>
         <a href="#updates">Updates</a>
-        <a href="#choose-service">Get Assistance</a>
         <a href="#contact">Contact</a>
     </nav>
-
 </header>
 
-<!-- HERO SECTION -->
-<div class="hero" id="home">
+<main>
 
+<section class="hero" id="home">
     <h1>Your Journey to Higher Education Starts Here</h1>
-
     <p>
-        Your trusted source for JAMB, WAEC, NECO and admission information.
-        Stay informed, prepare confidently and take the next step towards
-        your academic future.
+        Get admission information, JAMB assistance, examination updates
+        and guidance on your journey into higher institutions across Nigeria.
     </p>
+    <a href="#contact" class="btn">Get Started</a>
+</section>
 
-    <a href="#services" class="btn">Explore Our Services</a>
-
-    <a href="#choose-service" class="btn">Get Assistance</a>
-
-</div>
-
-<!-- ABOUT SECTION -->
 <section class="about" id="about">
-
-    <div class="heading">
-        <h2>Welcome to Admission Connect NG</h2>
+    <div class="about-content">
+        <h2 class="section-title">About Admission Connect NG</h2>
+        <p>
+            Admission Connect NG is an independent educational information
+            and support platform created to help students access admission
+            updates, examination information and registration guidance.
+        </p>
+        <p>
+            Our goal is to make educational information easier to access
+            and help candidates make informed admission decisions.
+        </p>
     </div>
+</section>
 
-    <p>
-        We are an independent educational information and support platform
-        committed to helping Nigerian students and candidates access useful
-        examination information, admission updates and registration guidance
-        across different institutions.
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="lead">
+        Explore the educational support and information available through
+        Admission Connect NG.
     </p>
 
-</section>
+    <div class="services-grid">
 
-<!-- SERVICES SECTION -->
-<section id="services">
-
-    <div class="heading">
-        <h2>Our Services</h2>
-        <p>Educational support for your academic journey</p>
-    </div>
-
-    <div class="cards">
-
-        <div class="card">
-            <div class="icon">🎓</div>
+        <div class="service-card">
             <h3>JAMB Services</h3>
-            <p>
-                ePIN assistance, change of institution or course,
-                JAMB result checking and admission letter printing.
-            </p>
+            <ul>
+                <li>ePIN assistance</li>
+                <li>Change of institution</li>
+                <li>Change of course</li>
+                <li>JAMB result checking</li>
+                <li>Admission letter printing</li>
+                <li>UTME registration guidance</li>
+            </ul>
         </div>
 
-        <div class="card">
-            <div class="icon">📘</div>
+        <div class="service-card">
             <h3>WAEC Services</h3>
-            <p>
-                WAEC examination information, updates and
-                result verification assistance.
-            </p>
+            <ul>
+                <li>WAEC examination updates</li>
+                <li>WAEC result information</li>
+                <li>Result verification assistance</li>
+                <li>Examination information</li>
+            </ul>
         </div>
 
-        <div class="card">
-            <div class="icon">📚</div>
+        <div class="service-card">
             <h3>NECO Services</h3>
-            <p>
-                NECO examination updates, result checking information
-                and result verification assistance.
-            </p>
+            <ul>
+                <li>NECO examination updates</li>
+                <li>NECO result checking information</li>
+                <li>Result verification assistance</li>
+                <li>Examination information</li>
+            </ul>
         </div>
 
-        <div class="card">
-            <div class="icon">🏫</div>
+        <div class="service-card">
             <h3>Admission Updates</h3>
-            <p>
-                Admission announcements, screening information
-                and registration updates from Nigerian institutions.
-            </p>
+            <ul>
+                <li>University admission updates</li>
+                <li>Polytechnic admission updates</li>
+                <li>College admission updates</li>
+                <li>Screening information</li>
+                <li>Admission registration guidance</li>
+            </ul>
         </div>
 
     </div>
-
 </section>
 
-<!-- LATEST UPDATES -->
-<section class="updates" id="updates">
+<section class="institutions" id="institutions">
+    <h2 class="section-title">Find Your Preferred Institution</h2>
+    <p class="lead">
+        Search for universities, polytechnics and colleges in Nigeria
+        through the official institution directories.
+    </p>
 
-    <div class="heading">
-        <h2>Latest Updates</h2>
-        <p>Stay informed about important educational announcements.</p>
-    </div>
+    <div class="search-box">
 
-    <div class="cards">
+        <form id="institutionSearch">
 
-        <div class="card">
-            <h3>JAMB Updates</h3>
-            <p>
-                Get important UTME registration and examination announcements.
-            </p>
-        </div>
+            <label for="institutionType">Select Institution Category</label>
+            <select id="institutionType" required>
+                <option value="">Choose institution category</option>
+                <option value="university">Universities</option>
+                <option value="polytechnic">Polytechnics</option>
+                <option value="college">Colleges of Education</option>
+                <option value="nursing">Colleges of Nursing</option>
+                <option value="health">Colleges of Health Technology</option>
+                <option value="other">Other approved technical institutions</option>
+            </select>
 
-        <div class="card">
-            <h3>WAEC & NECO Updates</h3>
-            <p>
-                Stay informed about examination schedules and result announcements.
-            </p>
-        </div>
+            <label for="institutionName">Institution Name</label>
+            <input
+                type="search"
+                id="institutionName"
+                placeholder="Enter institution name, town or state">
 
-        <div class="card">
-            <h3>Admission News</h3>
-            <p>
-                Follow admission announcements and screening information
-                from institutions.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- CHOOSE YOUR SERVICE -->
-<section class="service-request" id="choose-service">
-
-    <div class="heading">
-        <h2>Choose the Service You Need</h2>
-        <p>Select your preferred service and continue on WhatsApp.</p>
-    </div>
-
-    <div class="service-box">
-
-        <form id="serviceForm">
-            <label for="customerName">Your Full Name</label>
-<input type="text" id="customerName" placeholder="Enter your full name" required>
-
-<label for="institution">Preferred Institution</label>
-<input type="text" id="institution" placeholder="Enter your preferred institution">
-
-            <label for="service">
-                What service would you like assistance with?
-            </label>
-
-            <select id="service" required>
-
-                <option value="">-- Select a service --</option>
-
-                <optgroup label="JAMB Services">
-                    <option value="JAMB ePIN Assistance">JAMB ePIN Assistance</option>
-                    <option value="Change of Institution">Change of Institution</option>
-                    <option value="Change of Course">Change of Course</option>
-                    <option value="JAMB Result Checking">JAMB Result Checking</option>
-                    <option value="JAMB Admission Letter Printing">JAMB Admission Letter Printing</option>
-                </optgroup>
-
-                <optgroup label="WAEC Services">
-                    <option value="WAEC Examination Updates">WAEC Examination Updates</option>
-                    <option value="WAEC Result Verification">WAEC Result Verification</option>
-                </optgroup>
-
-                <optgroup label="NECO Services">
-                    <option value="NECO Examination Updates">NECO Examination Updates</option>
-                    <option value="NECO Result Checking Information">NECO Result Checking Information</option>
-                    <option value="NECO Result Verification">NECO Result Verification</option>
-                </optgroup>
-
-                <optgroup label="Admission Services">
-                    <option value="Admission Updates">Admission Updates</option>
-                    <option value="Admission Screening Information">Admission Screening Information</option>
-                    <option value="School Registration Information">School Registration Information</option>
-                    <option value="Admission Guidance">Admission Guidance</option>
-                </optgroup>
-
-                <option value="Other Enquiries">Other Enquiries</option>
-
+            <label for="institutionState">Select State</label>
+            <select id="institutionState">
+                <option value="">All States</option>
+                <option>Abia</option>
+                <option>Adamawa</option>
+                <option>Akwa Ibom</option>
+                <option>Anambra</option>
+                <option>Bauchi</option>
+                <option>Bayelsa</option>
+                <option>Benue</option>
+                <option>Borno</option>
+                <option>Cross River</option>
+                <option>Delta</option>
+                <option>Ebonyi</option>
+                <option>Edo</option>
+                <option>Ekiti</option>
+                <option>Enugu</option>
+                <option>Gombe</option>
+                <option>Imo</option>
+                <option>Jigawa</option>
+                <option>Kaduna</option>
+                <option>Kano</option>
+                <option>Katsina</option>
+                <option>Kebbi</option>
+                <option>Kogi</option>
+                <option>Kwara</option>
+                <option>Lagos</option>
+                <option>Nasarawa</option>
+                <option>Niger</option>
+                <option>Ogun</option>
+                <option>Ondo</option>
+                <option>Osun</option>
+                <option>Oyo</option>
+                <option>Plateau</option>
+                <option>Rivers</option>
+                <option>Sokoto</option>
+                <option>Taraba</option>
+                <option>Yobe</option>
+                <option>Zamfara</option>
+                <option>Federal Capital Territory</option>
             </select>
 
             <button type="submit" class="btn">
-                Continue to WhatsApp
+                Search Official Institution Directory
             </button>
 
         </form>
 
-        <p class="service-note">
-            You will be redirected to WhatsApp with your selected service
-            included in the message.
-        </p>
+        <div class="official-links">
+            <h3>Official Institution Directories</h3>
+
+            <a href="https://enuc.nuc.edu.ng/nus" target="_blank" rel="noopener">
+                National Universities Commission (NUC) – Universities
+            </a>
+
+            <a href="https://digitalnbte.nbte.gov.ng/Public/Institutions"
+               target="_blank" rel="noopener">
+                National Board for Technical Education (NBTE) – Polytechnics and Technical Institutions
+            </a>
+
+            <a href="https://www.ncce.gov.ng/AccreditedColleges"
+               target="_blank" rel="noopener">
+                National Commission for Colleges of Education (NCCE) – Colleges of Education
+            </a>
+        </div>
+
+        <div class="notice">
+            <strong>Important:</strong> Always confirm the accreditation
+            and admission status of an institution through the relevant
+            official regulatory body before making payments or applying.
+        </div>
 
     </div>
-
 </section>
 
-<!-- CONTACT SECTION -->
-<section class="contact" id="contact">
+<section class="updates" id="updates">
+    <h2 class="section-title">Latest Admission Updates</h2>
+    <p class="lead">
+        Stay informed about JAMB, WAEC, NECO and admission announcements.
+    </p>
 
-    <div class="heading">
-
-        <h2>Need Admission Assistance?</h2>
-
+    <div class="updates-content">
+        <h3>Don't Miss Important Information</h3>
         <p>
-            Connect with Admission Connect NG for enquiries
-            and available services.
+            Join our WhatsApp community to receive educational updates,
+            admission announcements and useful registration information.
         </p>
 
-        <a href="https://wa.me/2348165617621" class="btn">
-            Chat With Us on WhatsApp
+        <a class="whatsapp"
+           href="https://wa.me/2348165617621"
+           target="_blank" rel="noopener">
+            Join Our WhatsApp Community
         </a>
-
     </div>
-
 </section>
 
-<!-- FOOTER -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Request Our Services</h2>
+    <p class="lead">
+        Complete the form and continue your request through WhatsApp.
+    </p>
+
+    <div class="contact-container">
+        <form class="contact-form" id="serviceForm">
+
+            <label for="customerName">Full Name</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your full name"
+                required>
+
+            <label for="customerPhone">Phone Number</label>
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Enter your phone number"
+                required>
+
+            <label for="institution">Preferred Institution</label>
+            <input
+                type="text"
+                id="institution"
+                placeholder="Enter your preferred institution"
+                required>
+
+            <label for="service">Select Service Needed</label>
+            <select id="service" required>
+                <option value="">Choose a service</option>
+                <option>JAMB ePIN Assistance</option>
+                <option>Change of Institution</option>
+                <option>Change of Course</option>
+                <option>JAMB Result Checking</option>
+                <option>JAMB Admission Letter Printing</option>
+                <option>WAEC Services</option>
+                <option>NECO Services</option>
+                <option>University Admission Updates</option>
+                <option>Polytechnic Admission Updates</option>
+                <option>College Admission Updates</option>
+                <option>Other Enquiries</option>
+            </select>
+
+            <button type="submit" class="btn">
+                Submit Request Through WhatsApp
+            </button>
+
+        </form>
+
+        <div style="text-align:center;">
+            <p style="margin-top:25px;">
+                You can also contact us directly through WhatsApp.
+            </p>
+
+            <a class="whatsapp"
+               href="https://wa.me/2348165617621"
+               target="_blank" rel="noopener">
+                Chat With Us on WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
 <footer>
-
-    <p>© 2026 Admission Connect NG. All Rights Reserved.</p>
-
-    <p>Independent Educational Information and Support Platform.</p>
-
+    <p><strong>ADMISSION CONNECT NG</strong></p>
+    <p>Your Journey to Higher Education Starts Here.</p>
+    <p>WhatsApp: +234 816 561 7621</p>
+    <p>&copy; <span id="year"></span> Admission Connect NG. All Rights Reserved.</p>
+    <p>
+        Admission Connect NG is an independent educational information
+        and support platform. It is not an official representative of
+        JAMB, WAEC, NECO, NUC, NBTE, NCCE or any institution.
+    </p>
 </footer>
 
-<!-- WHATSAPP SERVICE REDIRECTION -->
 <script>
-document.getElementById("serviceForm").addEventListener("submit", function(event) {
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+document.getElementById("institutionSearch")
+.addEventListener("submit", function(event) {
+
     event.preventDefault();
 
-    const name = document.getElementById("customerName").value.trim();
-    const phone = document.getElementById("customerPhone").value.trim();
-    const institution = document.getElementById("institution").value.trim();
-    const service = document.getElementById("service").value;
+    const category =
+        document.getElementById("institutionType").value;
 
-    if (!name || !phone || !service) {
-        alert("Please enter your name, phone number and select a service.");
+    const name =
+        document.getElementById("institutionName").value.trim();
+
+    const state =
+        document.getElementById("institutionState").value;
+
+    if (!category) {
+        alert("Please select an institution category.");
         return;
     }
 
-    let message = "Hello Admission Connect NG.\n\n";
-    message += "My Name: " + name + "\n";
-    message += "My Phone Number: " + phone + "\n";
-    message += "Service Needed: " + service + "\n";
+    let directoryURL = "";
 
-    if (institution) {
-        message += "Preferred Institution: " + institution + "\n";
+    if (category === "university") {
+        directoryURL = "https://enuc.nuc.edu.ng/nus";
+    } else if (category === "college") {
+        directoryURL = "https://www.ncce.gov.ng/AccreditedColleges";
+    } else {
+        directoryURL =
+            "https://digitalnbte.nbte.gov.ng/Public/Institutions";
     }
 
-    message += "\nPlease guide me on how to proceed.";
+    let message = "Please search the official institution directory.";
+
+    if (name || state) {
+        message += "\nInstitution: " + (name || "Not specified");
+        message += "\nState: " + (state || "All States");
+    }
+
+    alert(message + "\n\nThe official directory will now open. Enter your search there.");
+
+    window.open(directoryURL, "_blank");
+});
+
+document.getElementById("serviceForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const customerName =
+        document.getElementById("customerName").value.trim();
+
+    const customerPhone =
+        document.getElementById("customerPhone").value.trim();
+
+    const institution =
+        document.getElementById("institution").value.trim();
+
+    const service =
+        document.getElementById("service").value;
+
+    if (!customerName || !customerPhone || !institution || !service) {
+        alert("Please complete all the required fields.");
+        return;
+    }
+
+    const message =
+`Hello Admission Connect NG.
+
+Customer Name: ${customerName}
+Phone Number: ${customerPhone}
+Preferred Institution: ${institution}
+Service Needed: ${service}
+
+Please guide me on how to proceed.`;
 
     const whatsappURL =
         "https://api.whatsapp.com/send?phone=2348165617621&text=" +
@@ -586,7 +701,7 @@ document.getElementById("serviceForm").addEventListener("submit", function(event
 
     window.open(whatsappURL, "_blank");
 });
-            </script>
+</script>
 
 </body>
 </html>
