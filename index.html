@@ -559,23 +559,31 @@ footer {
 document.getElementById("serviceForm").addEventListener("submit", function(event) {
     event.preventDefault();
 
+    const name = document.getElementById("customerName").value.trim();
+    const institution = document.getElementById("institution").value.trim();
     const service = document.getElementById("service").value;
 
-    if (!service) {
-        alert("Please select a service first.");
+    if (!name || !service) {
+        alert("Please enter your name and select a service.");
         return;
     }
 
-    const message = "Hello Admission Connect NG. I am interested in " +
-        service +
-        ". Please guide me on how to proceed.";
+    let message = "Hello Admission Connect NG.\n\n";
+    message += "My Name: " + name + "\n";
+    message += "Service Needed: " + service + "\n";
 
-    const whatsappURL = "https://api.whatsapp.com/send?phone=2348165617621&text=" +
+    if (institution) {
+        message += "Preferred Institution: " + institution + "\n";
+    }
+
+    message += "\nPlease guide me on how to proceed.";
+
+    const whatsappURL =
+        "https://api.whatsapp.com/send?phone=2348165617621&text=" +
         encodeURIComponent(message);
 
     window.open(whatsappURL, "_blank");
 });
-</script>
 </script>
 
 </body>
