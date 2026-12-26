@@ -1165,4 +1165,881 @@ YOUR TRUSTED ADMISSION INFORMATION PLATFORM
 
 <h1>
 Your Educational Journey
-S
+<!-- ================= HERO SECTION ================= -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-tag">WELCOME TO ADMISSION CONNECT NG</span>
+
+    <h1>
+      Your Gateway to
+      <span>Admission Success</span>
+    </h1>
+
+    <p>
+      Get reliable admission updates, JAMB information,
+      registration guidance and educational support
+      all in one place.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#services" class="btn btn-primary">Explore Services</a>
+      <a href="#apply" class="btn btn-outline">Get Started</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <h3>2027/2028</h3>
+        <p>Admission Session</p>
+      </div>
+
+      <div>
+        <h3>Multiple</h3>
+        <p>Institutions</p>
+      </div>
+
+      <div>
+        <h3>Reliable</h3>
+        <p>Information</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <span>ABOUT US</span>
+      <h2>Who We Are</h2>
+      <p>Your trusted guide to admission information and educational opportunities.</p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Making Admission Information Easier</h3>
+
+        <p>
+          Admission Connect NG is an educational information platform
+          created to help students access admission updates, JAMB
+          information, institution details and other educational services.
+        </p>
+
+        <p>
+          Our goal is to make important admission information easier
+          to access and understand while helping prospective students
+          make informed decisions about their educational future.
+        </p>
+
+        <a href="#contact" class="btn btn-primary">Contact Us</a>
+      </div>
+
+      <div class="about-cards">
+        <div class="about-card">
+          <h3>Our Mission</h3>
+          <p>
+            To provide accessible and helpful admission information
+            to students across Nigeria.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>Our Vision</h3>
+          <p>
+            To become a trusted platform for admission updates
+            and educational guidance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES SECTION ================= -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-heading">
+      <span>WHAT WE OFFER</span>
+      <h2>Our Services</h2>
+      <p>Choose the service you need and get assistance.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🎓</div>
+        <h3>Admission Updates</h3>
+        <p>
+          Get information about admission announcements,
+          application deadlines and admission lists.
+        </p>
+        <a href="#apply">Get Assistance →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📚</div>
+        <h3>JAMB Services</h3>
+        <p>
+          Get assistance with JAMB-related services
+          and important examination information.
+        </p>
+        <a href="#apply">Get Assistance →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🏫</div>
+        <h3>Institution Information</h3>
+        <p>
+          Explore universities, polytechnics and colleges
+          of education across Nigeria.
+        </p>
+        <a href="#institutions">Explore Institutions →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📄</div>
+        <h3>WAEC Services</h3>
+        <p>
+          Get assistance with WAEC result checking
+          and result verification information.
+        </p>
+        <a href="#apply">Get Assistance →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📝</div>
+        <h3>NECO Services</h3>
+        <p>
+          Access information and assistance relating
+          to NECO result checking and verification.
+        </p>
+        <a href="#apply">Get Assistance →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">💬</div>
+        <h3>Student Support</h3>
+        <p>
+          Get guidance and useful information
+          to help you with your admission journey.
+        </p>
+        <a href="#contact">Contact Us →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSTITUTION SECTION ================= -->
+<section class="institutions section" id="institutions">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>EXPLORE SCHOOLS</span>
+      <h2>Find Your Preferred Institution</h2>
+      <p>
+        Search for universities, polytechnics and colleges
+        of education in Nigeria.
+      </p>
+    </div>
+
+    <div class="institution-search">
+      <input
+        type="search"
+        id="institutionSearch"
+        placeholder="Search institution name..."
+      >
+
+      <select id="institutionCategory">
+        <option value="all">All Institutions</option>
+        <option value="university">Universities</option>
+        <option value="polytechnic">Polytechnics</option>
+        <option value="college">Colleges of Education</option>
+      </select>
+    </div>
+
+    <div class="institution-list" id="institutionList">
+
+      <div class="institution-card" data-category="university">
+        <h3>University of Lagos</h3>
+        <span>University</span>
+        <button onclick="selectInstitution('University of Lagos')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="university">
+        <h3>University of Ibadan</h3>
+        <span>University</span>
+        <button onclick="selectInstitution('University of Ibadan')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="university">
+        <h3>Obafemi Awolowo University</h3>
+        <span>University</span>
+        <button onclick="selectInstitution('Obafemi Awolowo University')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="university">
+        <h3>University of Nigeria Nsukka</h3>
+        <span>University</span>
+        <button onclick="selectInstitution('University of Nigeria Nsukka')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="university">
+        <h3>Ahmadu Bello University</h3>
+        <span>University</span>
+        <button onclick="selectInstitution('Ahmadu Bello University')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="university">
+        <h3>University of Benin</h3>
+        <span>University</span>
+        <button onclick="selectInstitution('University of Benin')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="polytechnic">
+        <h3>Yaba College of Technology</h3>
+        <span>Polytechnic</span>
+        <button onclick="selectInstitution('Yaba College of Technology')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="polytechnic">
+        <h3>Federal Polytechnic Ado-Ekiti</h3>
+        <span>Polytechnic</span>
+        <button onclick="selectInstitution('Federal Polytechnic Ado-Ekiti')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="polytechnic">
+        <h3>The Polytechnic Ibadan</h3>
+        <span>Polytechnic</span>
+        <button onclick="selectInstitution('The Polytechnic Ibadan')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="college">
+        <h3>Federal College of Education Zaria</h3>
+        <span>College of Education</span>
+        <button onclick="selectInstitution('Federal College of Education Zaria')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="college">
+        <h3>Adeyemi College of Education</h3>
+        <span>College of Education</span>
+        <button onclick="selectInstitution('Adeyemi College of Education')">
+          Select Institution
+        </button>
+      </div>
+
+      <div class="institution-card" data-category="college">
+        <h3>Federal College of Education Kano</h3>
+        <span>College of Education</span>
+        <button onclick="selectInstitution('Federal College of Education Kano')">
+          Select Institution
+        </button>
+      </div>
+
+    </div>
+
+    <p id="noInstitution" style="display:none;">
+      No institution found. Try another search.
+    </p>
+
+  </div>
+</section>
+
+<!-- ================= APPLICATION FORM ================= -->
+<section class="application section" id="apply">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>GET STARTED</span>
+      <h2>Request a Service</h2>
+      <p>Complete the form below to tell us what assistance you need.</p>
+    </div>
+
+    <div class="application-box">
+
+      <form id="applicationForm">
+
+        <div class="form-group">
+          <label for="studentName">Full Name</label>
+          <input
+            type="text"
+            id="studentName"
+            placeholder="Enter your full name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="studentPhone">Phone Number</label>
+          <input
+            type="tel"
+            id="studentPhone"
+            placeholder="Enter your phone number"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="studentEmail">Email Address</label>
+          <input
+            type="email"
+            id="studentEmail"
+            placeholder="Enter your email address"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="requestedService">Choose Service</label>
+          <select id="requestedService" required>
+            <option value="">Select a service</option>
+            <option>Admission Updates</option>
+            <option>JAMB ePIN Assistance</option>
+            <option>Change of UTME</option>
+            <option>Change of Institution</option>
+            <option>Change of Course</option>
+            <option>JAMB Admission Letter</option>
+            <option>JAMB Result</option>
+            <option>WAEC Result Checking</option>
+            <option>WAEC Result Verification</option>
+            <option>NECO Result Checking</option>
+            <option>NECO Result Verification</option>
+            <option>Institution Information</option>
+            <option>Other Enquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="preferredInstitution">Preferred Institution</label>
+          <input
+            type="text"
+            id="preferredInstitution"
+            placeholder="Select from the institution list above"
+            readonly
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="studentMessage">Additional Information</label>
+          <textarea
+            id="studentMessage"
+            rows="5"
+            placeholder="Tell us more about your request"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          Submit Request on WhatsApp
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADMISSION UPDATES ================= -->
+<section class="updates section" id="updates">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>STAY INFORMED</span>
+      <h2>Latest Admission Updates</h2>
+      <p>
+        Stay connected for important admission announcements
+        and educational information.
+      </p>
+    </div>
+
+    <div class="updates-content">
+
+      <div class="update-card">
+        <h3>2027/2028 Admission Session</h3>
+        <p>
+          Follow our platform for updates concerning
+          the 2027/2028 admission session.
+        </p>
+      </div>
+
+      <div class="update-card">
+        <h3>JAMB Information</h3>
+        <p>
+          Get useful information about JAMB registration,
+          examination and admission processes.
+        </p>
+      </div>
+
+      <div class="update-card">
+        <h3>Institution Announcements</h3>
+        <p>
+          Stay informed about admission announcements
+          from different Nigerian institutions.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="updates-action">
+      <h3>Don't Miss Important Updates</h3>
+      <p>Join our WhatsApp community to receive updates.</p>
+
+      <a
+        href="https://wa.me/2348165617621"
+        target="_blank"
+        class="btn btn-primary"
+      >
+        Join WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="how-it-works section" id="how-it-works">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>SIMPLE PROCESS</span>
+      <h2>How It Works</h2>
+      <p>Getting assistance is easy.</p>
+    </div>
+
+    <div class="steps-grid">
+
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <h3>Choose a Service</h3>
+        <p>Select the service you need from our service section.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <h3>Complete the Form</h3>
+        <p>Provide the necessary information in the application form.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <h3>Send Your Request</h3>
+        <p>Your request will be prepared for submission through WhatsApp.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <h3>Get Assistance</h3>
+        <p>Continue the conversation to receive guidance about your request.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ SECTION ================= -->
+<section class="faq section" id="faq">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>QUESTIONS AND ANSWERS</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Find answers to some common questions.</p>
+    </div>
+
+    <div class="faq-container">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What is Admission Connect NG?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Admission Connect NG is an educational information
+            platform that provides admission updates and assistance.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I find different institutions here?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Yes. You can search through the institution directory
+            for universities, polytechnics and colleges of education.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How can I request a service?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Select your preferred service, complete the request form
+            and submit your information through WhatsApp.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is Admission Connect NG connected to JAMB?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            Admission Connect NG is an independent information
+            and assistance platform. It is not the official JAMB website.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How can I contact the platform?
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          <p>
+            You can contact us through the WhatsApp link
+            or contact details provided on this website.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="contact section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>CONTACT US</span>
+      <h2>Get in Touch</h2>
+      <p>We are available to receive your questions and enquiries.</p>
+    </div>
+
+    <div class="contact-content">
+
+      <div class="contact-info">
+
+        <div class="contact-item">
+          <h3>WhatsApp</h3>
+          <p>Chat with us directly on WhatsApp.</p>
+          <a href="https://wa.me/2348165617621" target="_blank">
+            +234 816 561 7621
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <h3>Platform</h3>
+          <p>Admission Connect NG</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Our Focus</h3>
+          <p>
+            Admission updates, JAMB services,
+            institution information and student support.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="contact-message">
+        <h3>Need Assistance?</h3>
+        <p>
+          Send us a message on WhatsApp and tell us
+          how we can assist you.
+        </p>
+
+        <a
+          href="https://wa.me/2348165617621?text=Hello%20Admission%20Connect%20NG"
+          target="_blank"
+          class="btn btn-primary"
+        >
+          Chat With Us
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div class="footer-brand">
+        <h2>Admission <span>Connect NG</span></h2>
+        <p>
+          Connecting students with admission information
+          and educational opportunities across Nigeria.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#institutions">Institutions</a>
+        <a href="#updates">Updates</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Our Services</h3>
+        <a href="#apply">JAMB Services</a>
+        <a href="#apply">WAEC Services</a>
+        <a href="#apply">NECO Services</a>
+        <a href="#apply">Admission Assistance</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Connect With Us</h3>
+        <a href="https://wa.me/2348165617621" target="_blank">
+          WhatsApp
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        &copy; <span id="currentYear"></span>
+        Admission Connect NG. All Rights Reserved.
+      </p>
+
+      <p>
+        Providing admission information and educational support.
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ================= FLOATING WHATSAPP BUTTON ================= -->
+<a
+  href="https://wa.me/2348165617621"
+  class="floating-whatsapp"
+  target="_blank"
+  aria-label="Chat with us on WhatsApp"
+>
+  WhatsApp
+</a>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+
+  // Current year
+  document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+
+  // Institution search
+  const institutionSearch =
+    document.getElementById("institutionSearch");
+
+  const institutionCategory =
+    document.getElementById("institutionCategory");
+
+  const institutionCards =
+    document.querySelectorAll(".institution-card");
+
+  const noInstitution =
+    document.getElementById("noInstitution");
+
+
+  function filterInstitutions() {
+
+    const searchValue =
+      institutionSearch.value.toLowerCase().trim();
+
+    const categoryValue =
+      institutionCategory.value;
+
+    let visibleCount = 0;
+
+    institutionCards.forEach(function(card) {
+
+      const institutionName =
+        card.querySelector("h3").textContent.toLowerCase();
+
+      const institutionType =
+        card.dataset.category;
+
+      const matchesName =
+        institutionName.includes(searchValue);
+
+      const matchesCategory =
+        categoryValue === "all" ||
+        institutionType === categoryValue;
+
+      if (matchesName && matchesCategory) {
+
+        card.style.display = "block";
+        visibleCount++;
+
+      } else {
+
+        card.style.display = "none";
+
+      }
+
+    });
+
+    noInstitution.style.display =
+      visibleCount === 0 ? "block" : "none";
+
+  }
+
+
+  institutionSearch.addEventListener(
+    "input",
+    filterInstitutions
+  );
+
+  institutionCategory.addEventListener(
+    "change",
+    filterInstitutions
+  );
+
+
+  // Select institution
+  function selectInstitution(name) {
+
+    document.getElementById(
+      "preferredInstitution"
+    ).value = name;
+
+    document.getElementById(
+      "apply"
+    ).scrollIntoView({
+      behavior: "smooth"
+    });
+
+  }
+
+
+  // Application form submission
+  document.getElementById(
+    "applicationForm"
+  ).addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name =
+      document.getElementById("studentName").value.trim();
+
+    const phone =
+      document.getElementById("studentPhone").value.trim();
+
+    const email =
+      document.getElementById("studentEmail").value.trim();
+
+    const service =
+      document.getElementById("requestedService").value;
+
+    const institution =
+      document.getElementById("preferredInstitution").value;
+
+    const message =
+      document.getElementById("studentMessage").value.trim();
+
+
+    const whatsappMessage =
+      "Hello Admission Connect NG\n\n" +
+      "I would like to request a service.\n\n" +
+      "Full Name: " + name + "\n" +
+      "Phone Number: " + phone + "\n" +
+      "Email: " + (email || "Not provided") + "\n" +
+      "Service Required: " + service + "\n" +
+      "Preferred Institution: " +
+      (institution || "Not selected") + "\n" +
+      "Additional Information: " +
+      (message || "None");
+
+
+    const whatsappURL =
+      "https://wa.me/2348165617621?text=" +
+      encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank");
+
+  });
+
+
+  // FAQ accordion
+  const faqQuestions =
+    document.querySelectorAll(".faq-question");
+
+  faqQuestions.forEach(function(question) {
+
+    question.addEventListener("click", function() {
+
+      const answer =
+        this.nextElementSibling;
+
+      const isOpen =
+        answer.style.display === "block";
+
+      document.querySelectorAll(
+        ".faq-answer"
+      ).forEach(function(item) {
+
+        item.style.display = "none";
+
+      });
+
+      document.querySelectorAll(
+        ".faq-question span"
+      ).forEach(function(icon) {
+
+        icon.textContent = "+";
+
+      });
+
+      if (!isOpen) {
+
+        answer.style.display = "block";
+
+        this.querySelector("span").textContent = "−";
+
+      }
+
+    });
+
+  });
+
+</script>
+
+</body>
+</html>
