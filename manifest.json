@@ -1,6 +1,7 @@
 {
   "name": "Admission Connect NG",
   "short_name": "Admission Connect",
+  "description": "Admission Connect NG provides Nigerian admission updates, JAMB, WAEC and NECO information, and educational support.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
