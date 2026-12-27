@@ -1,0 +1,19 @@
+{
+  "name": "Admission Connect NG",
+  "short_name": "Admission Connect",
+  "description": "Your trusted guide to admission updates and educational services in Nigeria.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0756a5",
+  "icons": [
+    {
+      "src": "image.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
