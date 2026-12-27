@@ -1770,5 +1770,18 @@ institutionSearchForm.addEventListener("input", function () {
 
 renderInstitutions();
 </script>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js")
+      .then(function () {
+        console.log("Admission Connect NG app is ready");
+      })
+      .catch(function (error) {
+        console.log("App registration failed:", error);
+      });
+  });
+}
+         </script>
 </body>
 </html>
