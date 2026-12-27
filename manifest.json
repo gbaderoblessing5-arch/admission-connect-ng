@@ -1,20 +1,14 @@
-{
-  "name": "Admission Connect NG",
-  "short_name": "Admission Connect",
-  "description": "Admission Connect NG provides Nigerian admission updates, JAMB, WAEC and NECO information, and educational support.",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "theme_color": "#0756a5",
-  "background_color": "#ffffff",
-  "icons": [
-    {
-      "src": "image.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
-}
+"icons": [
+  {
+    "src": "image.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "image.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  }
+]
