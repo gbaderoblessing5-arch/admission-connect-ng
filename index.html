@@ -1869,6 +1869,37 @@ if ("serviceWorker" in navigator) {
   );
 
   console.log("Admission Connect NG database connected");
+
+(async function loadInstitutionsFromDatabase() {
+  const { data, error } = await window.admissionSupabase
+    .from("institutions")
+    .select("name, institution_type")
+    .order("name", { ascending: true });
+
+  if (error) {
+    console.error("Institution loading error:", error);
+    return;
+  }
+
+  const dropdown = document.querySelector('select');
+
+  if (!dropdown) {
+    console.error("Institution dropdown not found.");
+    return;
+  }
+
+  dropdown.innerHTML = '<option value="">Select Institution</option>';
+
+  data.forEach(function (institution) {
+    const option = document.createElement("option");
+    option.value = institution.name;
+    option.textContent = institution.name;
+    dropdown.appendChild(option);
+  });
+
+  console.log("Institutions loaded:", data.length);
+})();
+ 
 </script>
  
 </body>
