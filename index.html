@@ -1881,7 +1881,7 @@ if ("serviceWorker" in navigator) {
     return;
   }
 
-  const dropdown = document.querySelector('select');
+  const dropdown = document.getElementById('institutionSelect');
 
   if (!dropdown) {
     console.error("Institution dropdown not found.");
