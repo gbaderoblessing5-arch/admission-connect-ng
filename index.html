@@ -1888,14 +1888,26 @@ if ("serviceWorker" in navigator) {
     return;
   }
 
-  dropdown.innerHTML = '<option value="">Select Institution</option>';
+  const existingNames = new Set(
+  Array.from(dropdown.options)
+    .map(option => option.value.trim().toLowerCase())
+);
 
-  data.forEach(function (institution) {
-    const option = document.createElement("option");
-    option.value = institution.name;
-    option.textContent = institution.name;
-    dropdown.appendChild(option);
-  });
+data.forEach(function (institution) {
+  const name = institution.name.trim();
+  const key = name.toLowerCase();
+
+  if (!name || existingNames.has(key)) {
+    return;
+  }
+
+  const option = document.createElement("option");
+  option.value = name;
+  option.textContent = name;
+  dropdown.appendChild(option);
+
+  existingNames.add(key);
+});
 
   console.log("Institutions loaded:", data.length);
 })();
