@@ -1854,5 +1854,21 @@ if ("serviceWorker" in navigator) {
   <p><strong>Step 4:</strong> Tap Add.</p>
 </section>
 
+<!-- Supabase Database Connection -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+  const SUPABASE_URL = "https://daytmfkdruxtsrhhyhap.supabase.co";
+
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_mDYwMKMC2yIfHa323P1yGQ_RVUcCUxq";
+
+  window.admissionSupabase = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+
+  console.log("Admission Connect NG database connected");
+</script>
+ 
 </body>
 </html>
